@@ -11,6 +11,7 @@ struct ContentView: View {
     @State private var message = ""
     @State private var imageName = ""
     var body: some View {
+        
         VStack {
             Text("What's So Funny 'Bout?")
                 .font(.largeTitle)
